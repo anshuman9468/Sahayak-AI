@@ -7,7 +7,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Dashboard from "./screens/Dashboard";
 import Timeline from "./screens/Timeline";
 import NeuralHUD from "./screens/NeuralHUD";
-import Camera from "./screens/camera";
+import Camera from "./screens/Camera";
 import FindObject from "./screens/FindObject";
 import AddMemory from "./screens/AddMemory";
 import Emergency from "./screens/Emergency";
